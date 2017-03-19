@@ -15,5 +15,7 @@
 				<button class="btn btn-lg btn-primary btn-block" type="submit">Sign in</button>
 			</form>
 		</div>
+		<hr>
+		<a class="btn btn-lg btn-primary btn-block" href="/register">Register</a>
 	</div>
 @endsection
