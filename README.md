@@ -421,11 +421,3 @@ This project welcomes contributions. Please ensure:
 - Write tests for new features
 - Update documentation as needed
 
-## Contributors
-
-- **Johnny Huynh** - Project maintainer and modernization
-- **Historical Contributors** - Lachlan Porter, Craig Barry, Jarry Chen
-
-## License
-
-MIT License - see LICENSE file for details
